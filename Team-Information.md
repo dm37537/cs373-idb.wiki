@@ -1,4 +1,4 @@
-# Jin Kim,
+# Jin Kim
 * EID = jhk924
 * githubid = o0tomato0o 
 * Email = goodlookingtomato@yahoo.com
