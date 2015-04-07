@@ -1,4 +1,4 @@
-`def testCreatingLocation(self):
+>`def testCreatingLocation(self):
         location = Location('Austin, TX', 'Live music capital of the world', 'austin.jpg')
         assert location.Location == 'Austin, TX'
         assert location.Location_description == 'Live music capital of the world'
@@ -12,4 +12,4 @@ def testModifyingLocation(self):
         assert location.Location_description == 'City that never sleeps'
        assert location.Location_image == 'newyork.jpg'
 `
->The tests above are an example of unit tests written to tests our models. They test the creation of model objects and the modification of those objects after creation. 
+The tests above are an example of unit tests written to tests our models. They test the creation of model objects and the modification of those objects after creation. 
