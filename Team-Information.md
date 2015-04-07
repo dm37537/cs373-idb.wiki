@@ -1,24 +1,24 @@
 # Jin Kim,
-EID = jhk924
-githubid = o0tomato0o 
-Email = goodlookingtomato@yahoo.com
+* EID = jhk924
+* githubid = o0tomato0o 
+* Email = goodlookingtomato@yahoo.com
 
 # Da Meng 
-EID = dm37537, 
-githubid = dm37537, 
-Email = dameng@utexas.edu
+* EID = dm37537, 
+* githubid = dm37537, 
+* Email = dameng@utexas.edu
 
 # Kevin Valle 
-EID = kov57, 
-githubid = Kevin-Valle, 
-Email = kevinosvaldovalle@gmail.com
+* EID = kov57, 
+* githubid = Kevin-Valle, 
+* Email = kevinosvaldovalle@gmail.com
 
 # Chan Hee Park (Samuel) 
-EID = cp26745, 
-githubid = sparkhee93, 
-Email = sparkhee@gmail.com
+* EID = cp26745, 
+* githubid = sparkhee93, 
+* Email = sparkhee@gmail.com
 
 # Seung Youp Baek(John) 
-EID = sb32676, 
-githubid = bsy6766, 
-Email = bsy6766@gmail.com
+* EID = sb32676, 
+* githubid = bsy6766, 
+* Email = bsy6766@gmail.com
