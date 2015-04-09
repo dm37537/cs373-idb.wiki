@@ -3,7 +3,7 @@ The postgresql database is currently hosted on the cloud server. We attempted to
 
 #Connecting To The Database
 SQLAlchemy requires setting a configuration option with an appropriate connection string:
->SQLALCHEMY_DATABASE_URI = 'postgresql+psycopg2://<username>:<password>@localhost:5432/<database_name>'
-username: The database username
-password: The password for the user specified. We had to add the PASSWORD role option to the user for this to function
-database_name: name of the database to which we need to connect
+>SQLALCHEMY_DATABASE_URI = 'postgresql+psycopg2://<username>:<password>@localhost:5432/<database_name>'  
+username: The database username  
+password: The password for the user specified. We had to add the PASSWORD role option to the user for this to function  
+database_name: name of the database to which we need to connect  
