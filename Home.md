@@ -1,5 +1,11 @@
 Welcome to the cs373-idb wiki!
 
+>use it to generate map. at least thats how android would use it.
+>google API key:	
+ AIzaSyB1ToHnoBGgPt4NxVLQfQu_LrHf6P_t2YY
+
+
+
 # Project: Programmer Jobs on Indeed
 
 ### Jin Kim
