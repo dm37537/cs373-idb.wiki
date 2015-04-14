@@ -1,6 +1,7 @@
 Welcome to the cs373-idb wiki!
 
 >use it to generate map. at least thats how android would use it.
+https://developers.google.com/maps/documentation/javascript/examples/layer-kml
 >google API key:	
  AIzaSyB1ToHnoBGgPt4NxVLQfQu_LrHf6P_t2YY
 
