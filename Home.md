@@ -1,6 +1,6 @@
 Welcome to the cs373-idb wiki!
 
-# Project: Programmer Jobs on Indeed
+# Project: Programmer Jobs
 
 ### Jin Kim
 * EID = jhk924
