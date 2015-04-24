@@ -28,13 +28,13 @@ So in order to access jobs json, we would have to call address/api/job, and if w
 sample code of the api test is below
 
 | `def test_lang(self):`
-| 		`response = urllib2.urlopen('http://104.130.229.90:5000/api/language')`
-| 		`self.assertEqual(response.code, 200)`
-| 		`content = response.read()`
+| 		`response = requests.get('http://104.130.229.90:5000/api/language')`
+| 		`content = response.json()`
 | 		`# the whole dataset in the languages`
 |		`temp = # the whole dataset in the languages`
 | 		`self.assertTrue(content == temp)`
 
-as always, we have to test the similar concept for locations.json and company.json.
+as always, we have to test the similar concept for the location, company, job, and skillset enpoints.
 
+Our unit tests currently take a long time to initially run, which can cause the server to crash and need to be restarted.
 
